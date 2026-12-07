@@ -31,10 +31,21 @@ In the foundation skills cluster I moved from one-off sessions to designing whol
 
 | Where | What I heard | What I changed |
 |---|---|---|
-| 📘 [ICTICT309 plans](../04-ictict309-user-documentation/) | State learning outcomes at the start of every session, and give a full unit and assessment overview on Day 1. | Every Version 2 deck now opens with the outcomes. The Day 1 overview goes into the next version of the program. |
+| 📘 [ICTICT309 plans](../04-ictict309-user-documentation/) | State learning outcomes at the start of every session, and give a full unit and assessment overview on Day 1. | Every Version 2 deck now opens with the outcomes, and Version 2 of the program opens Day 1 with the overview. |
 | 🎧 [ICTICT219 delivery](../05-ictict219-client-queries/) | Give each role-play role its own one-page card, and combine the handouts. | Role cards and a single handout pack go into my next version of the session. |
 
 The timing problem from cluster 1 didn't come back. The assessor noted that the session was paced well and that I adjusted to the learners as I went.
+
+## 🎤 Delivering to a group and one-to-one
+
+In the delivery cluster I taught a group of four and then one learner in a workplace setting. Both were observed, and every criterion was rated Satisfactory. The improvement points were about how much I talk and how much room I leave for the learner.
+
+| Where | What I heard | What I'll do |
+|---|---|---|
+| 📘 [ICTICT309 group delivery](../04-ictict309-user-documentation/) | Slow my speech at key points, fewer filler words, more questions. One learner found the screen hard to see because of the room layout. | Pause at core points, break long explanations with short questions, and check the room layout before starting. |
+| 🧪 [ICTPRG433 workplace sessions](../07-ictprg433-workplace-software-testing/) | Give the learner more chances to do the task on his own and explain his thinking. | A short independent task after every demo, then specific feedback. Open-ended questions like "Why did you choose Fail?" |
+
+The ICTPRG433 advice sounded familiar. It's close to what I heard after my very first session: give the learner time to do it on his own. My timing has improved since then, but stepping back and letting the learner try first is still the habit I'm building.
 
 ## 🪞 Self-evaluation highlights
 

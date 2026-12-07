@@ -10,6 +10,7 @@
   <img src="https://img.shields.io/badge/Program-4_days-8B5CF6?style=flat-square">
   <img src="https://img.shields.io/badge/Sessions-3_%C3%97_30_min-F5B83D?style=flat-square">
   <img src="https://img.shields.io/badge/Focus-Foundation_skills_(ACSF)-0E9F9A?style=flat-square">
+  <img src="https://img.shields.io/badge/Delivered-15_Sep_2026_%C2%B7_4_learners-16A34A?style=flat-square">
 </p>
 
 A four-day training program I designed for a small group of junior ICT support staff who need to write user guides that non-technical clients can actually follow. Inside it are three back-to-back 30-minute sessions that take learners from *what makes a good guide* to a confirmed scope for their own Google Calendar user guide.
@@ -94,8 +95,25 @@ Two peers reviewed the training plan and session plans against a checklist and m
 | Feedback | What I changed |
 |---|---|
 | State the learning outcomes at the start of every session | Version 2 of all three decks opens with a "By the end of this session, you can…" slide |
-| Give a full overview of the unit and assessments on Day 1 | Planned as the first block of Day 1 in the next version of the program |
-| Make the program plan easier to read | Next version splits each block into bullet points, with a "state learning outcomes" step every day |
+| Give a full overview of the unit and assessments on Day 1 | Version 2 of the program opens Day 1 with the unit's purpose, how its four elements map onto the four days, and how learners are assessed |
+| Make the program plan easier to read | Version 2 splits each block into bullet points and starts every day by stating that day's learning outcomes |
+
+## ✅ How the sessions went
+
+I delivered all three sessions back to back on 15 September 2026, face to face in a campus training room, to a group of four learners, with my assessor observing. Before starting I ran a WHS check of the room: cables away from walkways, exits clear, no damaged equipment, workstations adjusted.
+
+| From | What they said |
+|---|---|
+| 👩‍🏫 Assessor | All 21 observation criteria rated Satisfactory in each of the three sessions. Comments: organised, calm and confident, a good variety of activities and facilitation strategies, and a useful topic for any industry. |
+| 👥 Learners | They liked the step-by-step structure, the practical activities and the checklist-based approach to documentation standards. Session 3 was one learner's favourite: "lots of fun." |
+
+### 🔁 Feedback into action
+
+| What I heard | What I'll do |
+|---|---|
+| Slow down a little, and watch the filler words (assessor and one learner) | Slow down at the core points, pause more, and use short questions to break up longer explanations |
+| More hands-on activities, please (one learner) | Keep the demos and practical tasks, and ask more questions so learners do more of the talking and I say less |
+| The room layout made the screen hard to see (one learner) | Check the room layout and screen position before the session starts |
 
 ## 🖼️ Slide previews
 
