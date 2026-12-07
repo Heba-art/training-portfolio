@@ -87,6 +87,16 @@ Each session stands on its own, but they build on each other: **understand → a
 - **Structured turn-taking in pairs.** Partner A explains, Partner B gives one strength and one improvement, then they swap. Nobody talks over anyone, and everyone gets a turn.
 - **Every session ends with evidence.** A findings sheet, a Google Docs skeleton, a saved scope statement.
 
+## 🔍 Reviewed by peers and an assessor
+
+Two peers reviewed the training plan and session plans against a checklist and marked every criterion as met. My assessor, a foundation skills specialist, confirmed that the strategies and resources suit this learner group and are built into the activities.
+
+| Feedback | What I changed |
+|---|---|
+| State the learning outcomes at the start of every session | Version 2 of all three decks opens with a "By the end of this session, you can…" slide |
+| Give a full overview of the unit and assessments on Day 1 | Planned as the first block of Day 1 in the next version of the program |
+| Make the program plan easier to read | Next version splits each block into bullet points, with a "state learning outcomes" step every day |
+
 ## 🖼️ Slide previews
 
 <details>

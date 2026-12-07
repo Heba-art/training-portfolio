@@ -25,6 +25,17 @@ flowchart LR
 | 📄 [Google Docs](../02-google-docs-basics/) | Rehearse every step while picturing the learners doing it, and park extra questions for later. | I now plan the practice time first and fit the explanation around it. The revised plan protects 7 minutes for review. |
 | 📊 [Google Sheets](../03-google-sheets-expense-tracker/) | Ask the learner to say out loud what he's doing, and have another example ready for fast finishers. | Think-aloud checks and a ready extension task are now part of how I plan. |
 
+## 📋 From single sessions to full programs
+
+In the foundation skills cluster I moved from one-off sessions to designing whole programs, and the feedback moved with me: less about timing, more about structure and resources.
+
+| Where | What I heard | What I changed |
+|---|---|---|
+| 📘 [ICTICT309 plans](../04-ictict309-user-documentation/) | State learning outcomes at the start of every session, and give a full unit and assessment overview on Day 1. | Every Version 2 deck now opens with the outcomes. The Day 1 overview goes into the next version of the program. |
+| 🎧 [ICTICT219 delivery](../05-ictict219-client-queries/) | Give each role-play role its own one-page card, and combine the handouts. | Role cards and a single handout pack go into my next version of the session. |
+
+The timing problem from cluster 1 didn't come back. The assessor noted that the session was paced well and that I adjusted to the learners as I went.
+
 ## 🪞 Self-evaluation highlights
 
 - 💪 **Strongest area:** linking theory to practice. Every session was built around a realistic task: a fake scam email, a real document, a personal budget.
