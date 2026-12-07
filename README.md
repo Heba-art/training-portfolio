@@ -1,32 +1,76 @@
-# Training Portfolio – Heba AL-Rubaye
+<p align="center">
+  <img src="assets/banner.png" alt="Training Portfolio – Heba AL-Rubaye" width="100%">
+</p>
 
-I'm a software tester and a qualified trainer and assessor (TAE40122). This repo collects training sessions I designed and delivered during my Certificate IV in Training and Assessment at Victoria University in 2026: session plans, slide decks and learner handouts.
+<p align="center">
+  <img src="https://img.shields.io/badge/TAE40122-Certificate_IV_in_Training_%26_Assessment-1F4E9C?style=for-the-badge" alt="TAE40122">
+  <img src="https://img.shields.io/badge/ISTQB-CTFL-2563EB?style=for-the-badge" alt="ISTQB CTFL">
+  <img src="https://img.shields.io/badge/ISTQB-CTAL--TAE-0E9F9A?style=for-the-badge" alt="ISTQB CTAL-TAE">
+  <a href="https://www.linkedin.com/in/heba-al-rubaye-21180021b"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
 
-Most of my industry work is in software testing and test automation, and my automation projects live in my other repos. This one shows the other half of what I do: how I plan and teach.
+I'm a software tester and a qualified trainer and assessor. This repo collects training sessions I designed and delivered during my Certificate IV in Training and Assessment at Victoria University in 2026: session plans, slide decks and learner handouts.
 
-## Sessions
+My automation projects live in my other repos. This one shows the other half of what I do: how I plan and teach.
 
-| # | Session | Format | Length | Inside |
-|---|---|---|---|---|
-| 01 | [Introduction to Cybersecurity](01-introduction-to-cybersecurity/) | Face to face, one-to-one | 30 min | Session plan, slides, handout |
+## 📚 Sessions
 
-More sessions are being added.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="01-introduction-to-cybersecurity/"><img src="01-introduction-to-cybersecurity/cover.png" alt="Introduction to Cybersecurity"></a>
+      <h3>🛡️ 01 · Introduction to Cybersecurity</h3>
+      Spotting phishing and malware, plus simple habits to stay safe online.<br><br>
+      <img src="https://img.shields.io/badge/Face_to_face-1--to--1-1F4E9C?style=flat-square">
+      <img src="https://img.shields.io/badge/30_min-F5B83D?style=flat-square">
+      <img src="https://img.shields.io/badge/Slides_%2B_handout-0E9F9A?style=flat-square">
+    </td>
+    <td width="50%" valign="top">
+      <a href="02-google-docs-basics/"><img src="02-google-docs-basics/cover.png" alt="Google Docs Basics"></a>
+      <h3>📄 02 · Google Docs Basics</h3>
+      Creating, formatting and sharing documents, taught live online.<br><br>
+      <img src="https://img.shields.io/badge/Online-Zoom-2563EB?style=flat-square">
+      <img src="https://img.shields.io/badge/2_learners-8B5CF6?style=flat-square">
+      <img src="https://img.shields.io/badge/30_min-F5B83D?style=flat-square">
+    </td>
+  </tr>
+</table>
 
-## How I plan a session
+More sessions are on the way.
 
-- I find out what the learner already knows and how they like to learn before I plan anything.
-- I build the session around Tell – Show – Do – Review (or I Do – We Do – You Do), so most of the time goes on the learner doing, not watching.
-- I use realistic examples instead of definitions. A fake bank email teaches phishing better than a slide of bullet points.
-- Every session ends with something the learner can keep, like a checklist or a handout.
-- Afterwards I write down what I'd change. Those notes are in each session's folder.
+## 🧭 How I plan a session
 
-## A note on privacy
+Every session follows the same rhythm, so most of the time goes on the learner doing, not watching:
 
-Learner names, feedback forms and Victoria University assessment templates are not included. Everything here is my own work, rewritten in my own format.
+```mermaid
+flowchart LR
+    T["🔵 Tell<br/>why it matters"] --> S["🟢 Show<br/>live demo"]
+    S --> D["🟠 Do<br/>learner practises"]
+    D --> R["🟣 Review<br/>check and feedback"]
+    R -. next skill .-> T
+    style T fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A
+    style S fill:#DCFCE7,stroke:#16A34A,color:#14532D
+    style D fill:#FFEDD5,stroke:#EA580C,color:#7C2D12
+    style R fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95
+```
 
-## About me
+- **Start with the learner.** I find out what they already know and how they like to learn before I plan anything.
+- **Real examples over definitions.** A fake bank email teaches phishing better than a slide of bullet points.
+- **Something to keep.** Every session ends with a checklist, a handout or a document the learner made.
+- **Reflect and fix.** After each session I write down what I'd change, and the next plan uses it. Those notes are in each session's folder.
 
-- ISTQB Certified Tester Foundation Level (CTFL) and Advanced Level Test Automation Engineer (CTAL-TAE)
-- More than five years in software testing and test automation in Australia and New Zealand
-- Certificate IV in Training and Assessment (TAE40122), Victoria University, 2026
-- [LinkedIn](https://www.linkedin.com/in/heba-al-rubaye-21180021b)
+## 🧰 Toolkit
+
+| Planning | Delivery | Assessment |
+|---|---|---|
+| Learner needs analysis, session plans, skills task breakdowns, WHS checks | Face to face and live online (Zoom), screen sharing, Mentimeter, Padlet, whiteboard | Questioning, observation, practical tasks, RPL, assessment validation |
+
+> [!NOTE]
+> Learner names, feedback forms and Victoria University assessment templates are not included. Everything here is my own work, rewritten in my own format.
+
+## 👩‍🏫 About me
+
+- 🧪 More than five years in software testing and test automation in Australia and New Zealand
+- 🏅 ISTQB Certified Tester Foundation Level (CTFL) and Advanced Level Test Automation Engineer (CTAL-TAE)
+- 🎓 Certificate IV in Training and Assessment (TAE40122), Victoria University, 2026
+- 🌏 Teaches in English and Arabic
