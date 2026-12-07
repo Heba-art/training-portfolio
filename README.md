@@ -53,6 +53,31 @@ My automation projects live in my other repos. This one shows the other half of 
   </tr>
 </table>
 
+## 🗓️ Training programs
+
+Full multi-day programs I designed around a unit from **ICT30120 Certificate III in Information Technology**, each with a foundation skills (ACSF) analysis and three back-to-back 30-minute sessions.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="04-ictict309-user-documentation/"><img src="04-ictict309-user-documentation/cover-1.jpg" alt="ICTICT309"></a>
+      <h3>📘 04 · ICTICT309 Create ICT User Documentation</h3>
+      Junior ICT staff learn to write user guides non-technical clients can follow, using Google Calendar.<br><br>
+      <img src="https://img.shields.io/badge/4--day_program-8B5CF6?style=flat-square">
+      <img src="https://img.shields.io/badge/3_%C3%97_30_min_sessions-F5B83D?style=flat-square">
+      <img src="https://img.shields.io/badge/ACSF_analysis-0E9F9A?style=flat-square">
+    </td>
+    <td width="50%" valign="top">
+      <a href="05-ictict219-client-queries/"><img src="05-ictict219-client-queries/cover.jpg" alt="ICTICT219"></a>
+      <h3>🎧 05 · ICTICT219 Resolve ICT Client Queries</h3>
+      A help-desk program built around one call: "I can't access my work email."<br><br>
+      <img src="https://img.shields.io/badge/4--day_program-8B5CF6?style=flat-square">
+      <img src="https://img.shields.io/badge/Role--play-E11D48?style=flat-square">
+      <img src="https://img.shields.io/badge/ACSF_analysis-0E9F9A?style=flat-square">
+    </td>
+  </tr>
+</table>
+
 More sessions are on the way.
 
 ## 🧭 How I plan a session
@@ -80,7 +105,7 @@ flowchart LR
 
 | Planning | Delivery | Assessment |
 |---|---|---|
-| Learner needs analysis, session plans, skills task breakdowns, WHS checks | Face to face and live online (Zoom), screen sharing, Mentimeter, Padlet, whiteboard | Questioning, observation, practical tasks, RPL, assessment validation |
+| Learner needs analysis, foundation skills (ACSF) analysis, training programs, session plans, skills task breakdowns, WHS checks | Face to face and live online (Zoom), screen sharing, Mentimeter, Padlet, whiteboard | Questioning, observation, practical tasks, RPL, assessment validation |
 
 > [!NOTE]
 > Learner names, feedback forms and Victoria University assessment templates are not included. Everything here is my own work, rewritten in my own format.
