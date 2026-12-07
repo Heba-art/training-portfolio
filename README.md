@@ -4,6 +4,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/TAE40122-Certificate_IV_in_Training_%26_Assessment-1F4E9C?style=for-the-badge" alt="TAE40122">
+  <a href="grade.md"><img src="https://img.shields.io/badge/Units-12%2F12_Competent-16A34A?style=for-the-badge" alt="12 of 12 units Competent"></a>
+  <a href="grade.md#-certificate"><img src="https://img.shields.io/badge/Certificate-Issued_4_Dec_2026-F5B83D?style=for-the-badge" alt="Certificate issued 4 December 2026"></a>
+  <a href="https://www.myequals.net/sharelink/f0d6410a-d1be-4e97-a222-5c14d59f1d26/845ef6cb-5d84-4212-8e5d-c938d6e9d649"><img src="https://img.shields.io/badge/%E2%9C%94_Verify-My_eQuals-0E9F9A?style=for-the-badge" alt="Verify on My eQuals"></a>
   <img src="https://img.shields.io/badge/ISTQB-CTFL-2563EB?style=for-the-badge" alt="ISTQB CTFL">
   <img src="https://img.shields.io/badge/ISTQB-CTAL--TAE-0E9F9A?style=for-the-badge" alt="ISTQB CTAL-TAE">
   <a href="https://www.linkedin.com/in/heba-al-rubaye-21180021b"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -153,7 +156,35 @@ Full multi-day programs I designed around a unit from **ICT30120 Certificate III
 
 How feedback from each session changed the next one, from timing fixes in my first sessions to structure and resources in full programs, plus my professional development plan. **[Read it →](reflective-practice/)**
 
-More sessions are on the way.
+
+## 🎓 Units and results
+
+All 12 units of the TAE40122 Certificate IV in Training and Assessment at Victoria University. I studied full time from July to November 2026, and the qualification was conferred on 4 December 2026.
+
+Australian VET is competency-based, so units get a result, not a mark. My official transcript shows **PP (Achieved competency)** for every unit.
+
+<p>
+  <a href="grade.md#-certificate"><img src="assets/tae40122-certificate.jpg" alt="TAE40122 certificate" width="220" align="right"></a>
+</p>
+
+🏅 **Certificate:** issued by Victoria University on 4 December 2026. [See it in full →](grade.md#-certificate) · [✔ Verify it on My eQuals](https://www.myequals.net/sharelink/f0d6410a-d1be-4e97-a222-5c14d59f1d26/845ef6cb-5d84-4212-8e5d-c938d6e9d649)
+
+| Unit | Title | Type | Where to see it | Result |
+|---|---|---|---|---|
+| TAEPDD401 | Work effectively in the VET sector | Core | [🌱 Reflective practice](reflective-practice/) | ✅ Competent (PP) |
+| TAEDES411 | Use nationally recognised training products to meet vocational training needs | Core | [🏗️ 09](09-ict30120-qualification-package/) | ✅ Competent (PP) |
+| TAEDES412 | Design and develop plans for vocational training | Core | [📘 04](04-ictict309-user-documentation/) · [🎧 05](05-ictict219-client-queries/) | ✅ Competent (PP) |
+| TAEDEL411 | Facilitate vocational training | Core | [📘 04](04-ictict309-user-documentation/) | ✅ Competent (PP) |
+| TAEASS412 | Assess competence | Core | [⚖️ 08](08-assessment-and-validation/) | ✅ Competent (PP) |
+| TAEASS413 | Participate in assessment validation | Core | [⚖️ 08](08-assessment-and-validation/) | ✅ Competent (PP) |
+| TAEDEL311 | Provide work skill instruction | Elective (Group A) | [🛡️ 01](01-introduction-to-cybersecurity/) · [📄 02](02-google-docs-basics/) · [📊 03](03-google-sheets-expense-tracker/) | ✅ Competent (PP) |
+| TAEDEL412 | Facilitate workplace-based learning | Elective (Group A) | [🧪 07](07-ictprg433-workplace-software-testing/) | ✅ Competent (PP) |
+| TAEASS404 | Assess competence in an online environment | Elective (Group A) | [💻 10](10-chcdiv001-online-diversity-sessions/) | ✅ Competent (PP) |
+| TAEDEL405 | Plan, organise and facilitate online learning | Elective (Group A) | [💻 10](10-chcdiv001-online-diversity-sessions/) | ✅ Competent (PP) |
+| TAELLN422 | Use foundation skills resources, strategies and advice | Elective | [📘 04](04-ictict309-user-documentation/) · [🎧 05](05-ictict219-client-queries/) | ✅ Competent (PP) |
+| BSBCMM411 | Make presentations | Elective | [🎥 06](06-instructional-video-google-sheets-budget/) | ✅ Competent (PP) |
+
+📄 **Task-by-task results for all 27 assessment tasks, with assessor comments: [grade.md](grade.md)**
 
 ## 🧭 How I plan a session
 
@@ -189,5 +220,5 @@ flowchart LR
 
 - 🧪 More than five years in software testing and test automation in Australia and New Zealand
 - 🏅 ISTQB Certified Tester Foundation Level (CTFL) and Advanced Level Test Automation Engineer (CTAL-TAE)
-- 🎓 Certificate IV in Training and Assessment (TAE40122), Victoria University, 2026
+- 🎓 Certificate IV in Training and Assessment (TAE40122), Victoria University, conferred December 2026 ([results and certificate](grade.md))
 - 🌏 Teaches in English and Arabic

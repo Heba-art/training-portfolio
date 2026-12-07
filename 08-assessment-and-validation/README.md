@@ -101,6 +101,8 @@ The conversations with candidates went well. My assessor's feedback kept pointin
 | Complete the preparation checklist in full | Fill it in with the candidate during the briefing and get it signed and dated before we finish |
 | Name the support options, don't just ask | List what's actually available: language and literacy support, verbal questions or a scribe, other formats, extra time |
 
+Two of my own tasks taught me the same lesson the hard way. My pre-validation report went back once because the unit details (code, title, release number and date) didn't match training.gov.au. And my first result and feedback forms went back because the feedback was too brief: it listed the evidence instead of explaining what each learner showed and how it met the requirements. I rewrote all four forms with specific comments linked to the evidence, and both tasks were then marked Satisfactory. It's a small thing on paper, but it's exactly what I later found missing in other assessors' samples.
+
 I turned all of this into a one-page checklist I'll use before, during and after every assessment: **[assessor-checklist.md](assessor-checklist.md)**.
 
 > [!NOTE]
