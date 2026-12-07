@@ -44,11 +44,12 @@ My automation projects live in my other repos. This one shows the other half of 
       <img src="https://img.shields.io/badge/Slides_%2B_worksheet-0E9F9A?style=flat-square">
     </td>
     <td width="50%" valign="top">
-      <a href="reflective-practice/"><img src="assets/reflective-banner.png" alt="Reflective Practice"></a>
-      <h3>🌱 Reflective Practice</h3>
-      How feedback from each session changed the next one, plus my professional development plan.<br><br>
-      <img src="https://img.shields.io/badge/Feedback_%E2%86%92_action-8B5CF6?style=flat-square">
-      <img src="https://img.shields.io/badge/PD_plan-16A34A?style=flat-square">
+      <a href="06-instructional-video-google-sheets-budget/"><img src="06-instructional-video-google-sheets-budget/cover.png" alt="Simple Monthly Budget in Google Sheets"></a>
+      <h3>🎥 06 · Video: Simple Monthly Budget</h3>
+      A 7-minute screen demo for beginners, from a blank sheet to a balance that updates itself.<br><br>
+      <a href="https://drive.google.com/file/d/1LFNmoioxxG7Vqgi4PBKhXaLfjguAZlpf/view?usp=sharing"><img src="https://img.shields.io/badge/%E2%96%B6_Watch-7_min-E11D48?style=flat-square&logo=googledrive&logoColor=white"></a>
+      <img src="https://img.shields.io/badge/BSBCMM411-1F4E9C?style=flat-square">
+      <img src="https://img.shields.io/badge/Peer_ratings_4%2F4-16A34A?style=flat-square">
     </td>
   </tr>
 </table>
@@ -77,6 +78,12 @@ Full multi-day programs I designed around a unit from **ICT30120 Certificate III
     </td>
   </tr>
 </table>
+
+## 🌱 Reflective practice
+
+<a href="reflective-practice/"><img src="assets/reflective-banner.png" alt="Reflective Practice" width="100%"></a>
+
+How feedback from each session changed the next one, from timing fixes in my first sessions to structure and resources in full programs, plus my professional development plan. **[Read it →](reflective-practice/)**
 
 More sessions are on the way.
 
