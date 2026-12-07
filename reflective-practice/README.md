@@ -58,6 +58,18 @@ The assessment cluster added a new kind of feedback. The candidates were happy: 
 
 Validating other assessors' work is what made this click. Missing signatures, dates and adjustment records were some of the biggest problems we found, because nobody else can check a decision that wasn't written down. I turned these actions into an [assessor checklist](../08-assessment-and-validation/assessor-checklist.md) for before, during and after every assessment.
 
+## 💻 Teaching and assessing online
+
+The last cluster took everything online: two live Zoom sessions and two assessments, one live and one self-paced. My assessor rated every criterion Satisfactory and all three learners rated every question at the top level, but the feedback still gave me three clear changes.
+
+| What I heard | What I'll do |
+|---|---|
+| The slides were text-heavy (a learner, after both sessions) | Fewer words, and a picture or icon every few slides |
+| Leave time after activities to share ideas and give feedback (assessor) | Plan 2–3 minutes after each activity to sum up and give feedback |
+| Check understanding before the assessment, and say how results come back (assessor) | A couple of quick questions first, then tell learners how and when they'll get their results |
+
+The second one sounds familiar. In my [ICTPRG433 sessions](../07-ictprg433-workplace-software-testing/) the advice was to give the learner more room to do things on his own, and here it was more room to talk after doing. Both point the same way: I plan a lot of activity, and next I need to protect the minutes after it.
+
 ## 🪞 Self-evaluation highlights
 
 - 💪 **Strongest area:** linking theory to practice. Every session was built around a realistic task: a fake scam email, a real document, a personal budget.

@@ -130,6 +130,23 @@ Full multi-day programs I designed around a unit from **ICT30120 Certificate III
   </tr>
 </table>
 
+## 💻 Online training and assessment
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="10-chcdiv001-online-diversity-sessions/"><img src="10-chcdiv001-online-diversity-sessions/cover-1.jpg" alt="CHCDIV001 Work with diverse people, live online"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💻 10 · CHCDIV001 Work with Diverse People</h3>
+      Two live Zoom sessions on bias, culture and communication, made safe for an online group with made-up scenarios and anonymous polls. Ends with one live and one self-paced assessment.<br><br>
+      <img src="https://img.shields.io/badge/Online-Zoom-2563EB?style=flat-square">
+      <img src="https://img.shields.io/badge/2_%C3%97_30_min_%2B_2_assessments-F5B83D?style=flat-square">
+      <img src="https://img.shields.io/badge/Learner_ratings-90%2F90-16A34A?style=flat-square">
+    </td>
+  </tr>
+</table>
+
 ## 🌱 Reflective practice
 
 <a href="reflective-practice/"><img src="assets/reflective-banner.png" alt="Reflective Practice" width="100%"></a>
@@ -163,7 +180,7 @@ flowchart LR
 
 | Planning | Delivery | Assessment |
 |---|---|---|
-| Training and assessment strategies (TAS), qualification packaging, learner needs analysis, foundation skills (ACSF) analysis, training programs, workplace learning plans, session plans, skills task breakdowns, WHS checks | Face to face and live online (Zoom), screen sharing, Mentimeter, Padlet, whiteboard | Questioning, observation, practical tasks, RPL, contextualising assessment tools, moderation, pre- and post-assessment validation |
+| Training and assessment strategies (TAS), qualification packaging, learner needs analysis, foundation skills (ACSF) analysis, training programs, workplace learning plans, session plans, skills task breakdowns, WHS checks | Face to face and live online (Zoom), screen sharing, breakout rooms, Mentimeter, Padlet, whiteboard | Questioning, observation, practical tasks, live and self-paced online assessment, RPL, contextualising assessment tools, moderation, pre- and post-assessment validation |
 
 > [!NOTE]
 > Learner names, feedback forms and Victoria University assessment templates are not included. Everything here is my own work, rewritten in my own format.
