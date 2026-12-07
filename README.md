@@ -54,6 +54,23 @@ My automation projects live in my other repos. This one shows the other half of 
   </tr>
 </table>
 
+## 🏗️ Qualification design
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="09-ict30120-qualification-package/"><img src="09-ict30120-qualification-package/cover.png" alt="ICT30120 packaged for software testing"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏗️ 09 · ICT30120 Packaged for Software Testing</h3>
+      The big picture before any session plan: a Certificate III in IT packaged for four web developers who need to test software properly. Twelve units, a 52-week part-time schedule, and the hours that make it work alongside a full-time job.<br><br>
+      <img src="https://img.shields.io/badge/6_core_%2B_6_electives-2563EB?style=flat-square">
+      <img src="https://img.shields.io/badge/52_weeks_%C2%B7_750_hours-F5B83D?style=flat-square">
+      <img src="https://img.shields.io/badge/Peer_reviewed-16A34A?style=flat-square">
+    </td>
+  </tr>
+</table>
+
 ## 🗓️ Training programs
 
 Full multi-day programs I designed around a unit from **ICT30120 Certificate III in Information Technology**, each with a foundation skills (ACSF) analysis and three back-to-back 30-minute sessions.
@@ -146,7 +163,7 @@ flowchart LR
 
 | Planning | Delivery | Assessment |
 |---|---|---|
-| Learner needs analysis, foundation skills (ACSF) analysis, training programs, workplace learning plans, session plans, skills task breakdowns, WHS checks | Face to face and live online (Zoom), screen sharing, Mentimeter, Padlet, whiteboard | Questioning, observation, practical tasks, RPL, contextualising assessment tools, moderation, pre- and post-assessment validation |
+| Training and assessment strategies (TAS), qualification packaging, learner needs analysis, foundation skills (ACSF) analysis, training programs, workplace learning plans, session plans, skills task breakdowns, WHS checks | Face to face and live online (Zoom), screen sharing, Mentimeter, Padlet, whiteboard | Questioning, observation, practical tasks, RPL, contextualising assessment tools, moderation, pre- and post-assessment validation |
 
 > [!NOTE]
 > Learner names, feedback forms and Victoria University assessment templates are not included. Everything here is my own work, rewritten in my own format.
