@@ -34,6 +34,23 @@ My automation projects live in my other repos. This one shows the other half of 
       <img src="https://img.shields.io/badge/30_min-F5B83D?style=flat-square">
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="03-google-sheets-expense-tracker/"><img src="03-google-sheets-expense-tracker/cover.png" alt="Google Sheets Basics"></a>
+      <h3>📊 03 · Google Sheets: Expense Tracker</h3>
+      The learner builds his own budget tracker with SUM, MAX and MIN.<br><br>
+      <img src="https://img.shields.io/badge/Face_to_face-1--to--1-1F4E9C?style=flat-square">
+      <img src="https://img.shields.io/badge/30_min-F5B83D?style=flat-square">
+      <img src="https://img.shields.io/badge/Slides_%2B_worksheet-0E9F9A?style=flat-square">
+    </td>
+    <td width="50%" valign="top">
+      <a href="reflective-practice/"><img src="assets/reflective-banner.png" alt="Reflective Practice"></a>
+      <h3>🌱 Reflective Practice</h3>
+      How feedback from each session changed the next one, plus my professional development plan.<br><br>
+      <img src="https://img.shields.io/badge/Feedback_%E2%86%92_action-8B5CF6?style=flat-square">
+      <img src="https://img.shields.io/badge/PD_plan-16A34A?style=flat-square">
+    </td>
+  </tr>
 </table>
 
 More sessions are on the way.
@@ -57,7 +74,7 @@ flowchart LR
 - **Start with the learner.** I find out what they already know and how they like to learn before I plan anything.
 - **Real examples over definitions.** A fake bank email teaches phishing better than a slide of bullet points.
 - **Something to keep.** Every session ends with a checklist, a handout or a document the learner made.
-- **Reflect and fix.** After each session I write down what I'd change, and the next plan uses it. Those notes are in each session's folder.
+- **Reflect and fix.** After each session I write down what I'd change, and the next plan uses it. The [Reflective Practice](reflective-practice/) page shows how each session changed the next one.
 
 ## 🧰 Toolkit
 

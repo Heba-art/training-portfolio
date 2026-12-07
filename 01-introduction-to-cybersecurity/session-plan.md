@@ -23,7 +23,18 @@
 
 These skills apply straight away to everyday life, and later to any workplace.
 
-## 🧰 3. Resources
+## 🧠 3. Adult learning principles
+
+| Principle | How it shows up in this session |
+|---|---|
+| Need to know | I open by explaining why cybersecurity matters to him personally, since he banks and emails online every day. |
+| Experience | Every example builds on what he already does: checking email, using online banking, social media. |
+| Readiness to learn | Only habits he can use straight away: checking the sender, pausing before clicking, stronger passwords. |
+| Orientation to learning | Real-life problems instead of theory. He analyses realistic scam emails rather than memorising definitions. |
+| Self-concept | Learner-centred, not a lecture. He decides for himself which scenarios are safe and explains why. |
+| Motivation | Plain language, questions welcome at any time, and specific feedback on what he got right. |
+
+## 🧰 4. Resources
 
 | Resource | Why I chose it |
 |---|---|
@@ -33,7 +44,7 @@ These skills apply straight away to everyday life, and later to any workplace.
 | Printed handout (Cyber Safety Habits Checklist) | Something physical to keep and refer back to after the session. |
 | Whiteboard | To write key points, record his answers in the activity and support the recap. |
 
-## 🪜 4. Skills task breakdown
+## 🪜 5. Skills task breakdown
 
 🔵 Tell · 🟢 Show · 🟠 Do · 🟣 Review
 
@@ -52,7 +63,7 @@ These skills apply straight away to everyday life, and later to any workplace.
 | 11 | References | Point to the Australian Cyber Security Centre pages the content is based on, for further reading. Slide 11. | 🟣 Review |
 | 12 | Close | Thank the learner and invite any last questions. Slide 12. | 🟣 Review |
 
-## ⏱️ 5. Timing
+## ⏱️ 6. Timing
 
 | Time | Topic | Activity | Resources |
 |---|---|---|---|
@@ -67,7 +78,7 @@ These skills apply straight away to everyday life, and later to any workplace.
 | 2 min | Recap | Quick verbal recall questions | Slide 9 |
 | 2 min | Feedback and next steps | Specific feedback and one simple next step | Slide 10 |
 
-## 🦺 6. WHS check of the training room
+## 🦺 7. WHS check of the training room
 
 | Hazard | Risk | Rating | Control |
 |---|---|---|---|
@@ -77,7 +88,7 @@ These skills apply straight away to everyday life, and later to any workplace.
 | Poor lighting | Eye strain, difficulty reading slides | Low | Make sure the room is well lit and adjust if needed |
 | Emergency evacuation | Delay leaving the room | Low | Keep exits clear and follow the campus emergency procedures |
 
-## ✉️ 7. Invitation sent to the learner
+## ✉️ 8. Invitation sent to the learner
 
 Sent a few days before the session (personal details removed):
 
