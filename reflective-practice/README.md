@@ -47,6 +47,17 @@ In the delivery cluster I taught a group of four and then one learner in a workp
 
 The ICTPRG433 advice sounded familiar. It's close to what I heard after my very first session: give the learner time to do it on his own. My timing has improved since then, but stepping back and letting the learner try first is still the habit I'm building.
 
+## 🧾 Assessing and validating
+
+The assessment cluster added a new kind of feedback. The candidates were happy: all four answered Yes to every question on their feedback forms. My assessor's notes, read side by side, kept pointing to the same thing: the records.
+
+| Where | What I heard | What I'll do |
+|---|---|---|
+| 🔍 Pre- and post-assessment validation | Make recommendations more specific and explain how each change improves the assessment. I heard this twice, so it's my main area. | Link every recommendation to a requirement, say exactly what to change and why. Keep tool findings and judgement findings in separate lists. |
+| 📝 Assessing learners and RPL candidates | Name the support options clearly, document support needs and adjustments, and complete the preparation checklist in full. | Fill in and sign the checklist during the briefing, list the actual support options, and record every adjustment and why it doesn't change the standard. |
+
+Validating other assessors' work is what made this click. Missing signatures, dates and adjustment records were some of the biggest problems we found, because nobody else can check a decision that wasn't written down. I turned these actions into an [assessor checklist](../08-assessment-and-validation/assessor-checklist.md) for before, during and after every assessment.
+
 ## 🪞 Self-evaluation highlights
 
 - 💪 **Strongest area:** linking theory to practice. Every session was built around a realistic task: a fake scam email, a real document, a personal budget.

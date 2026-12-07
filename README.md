@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/heba-al-rubaye-21180021b"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
-I'm a software tester and a qualified trainer and assessor. This repo collects training sessions I designed and delivered during my Certificate IV in Training and Assessment at Victoria University in 2026: session plans, slide decks and learner handouts.
+I'm a software tester and a qualified trainer and assessor. This repo collects the training and assessment work I did during my Certificate IV in Training and Assessment at Victoria University in 2026: session plans, slide decks, learner handouts, and how I assess and validate.
 
 My automation projects live in my other repos. This one shows the other half of what I do: how I plan and teach.
 
@@ -96,6 +96,23 @@ Full multi-day programs I designed around a unit from **ICT30120 Certificate III
   </tr>
 </table>
 
+## ✅ Assessment and validation
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="08-assessment-and-validation/"><img src="08-assessment-and-validation/cover.png" alt="Assessment, RPL and validation"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚖️ 08 · Assessment, RPL and Validation</h3>
+      The other half of the job: validating tools before use, assessing two learners (one with a contextualised kit), running two RPL assessments, then validating the judgements as scribe, assessor and chair. Plus the assessor checklist I built from it.<br><br>
+      <img src="https://img.shields.io/badge/TAEASS412_%C2%B7_TAEASS413-5B21B6?style=flat-square">
+      <img src="https://img.shields.io/badge/4_candidates-2563EB?style=flat-square">
+      <img src="https://img.shields.io/badge/6_validation_sessions-F5B83D?style=flat-square">
+    </td>
+  </tr>
+</table>
+
 ## 🌱 Reflective practice
 
 <a href="reflective-practice/"><img src="assets/reflective-banner.png" alt="Reflective Practice" width="100%"></a>
@@ -129,7 +146,7 @@ flowchart LR
 
 | Planning | Delivery | Assessment |
 |---|---|---|
-| Learner needs analysis, foundation skills (ACSF) analysis, training programs, workplace learning plans, session plans, skills task breakdowns, WHS checks | Face to face and live online (Zoom), screen sharing, Mentimeter, Padlet, whiteboard | Questioning, observation, practical tasks, RPL, assessment validation |
+| Learner needs analysis, foundation skills (ACSF) analysis, training programs, workplace learning plans, session plans, skills task breakdowns, WHS checks | Face to face and live online (Zoom), screen sharing, Mentimeter, Padlet, whiteboard | Questioning, observation, practical tasks, RPL, contextualising assessment tools, moderation, pre- and post-assessment validation |
 
 > [!NOTE]
 > Learner names, feedback forms and Victoria University assessment templates are not included. Everything here is my own work, rewritten in my own format.
