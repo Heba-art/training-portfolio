@@ -34,7 +34,7 @@ The official digital copy is held on My eQuals, the Australian and New Zealand p
 | 2️⃣ Training products | TAEDES411 | 2 / 2 ✅ | PP | [09](09-ict30120-qualification-package/) |
 | 3️⃣ Design | TAEDES412 · TAELLN422 | 4 / 4 ✅ | PP · PP | [04](04-ictict309-user-documentation/) · [05](05-ictict219-client-queries/) |
 | 4️⃣ Deliver training | TAEDEL411 · TAEDEL412 | 4 / 4 ✅ | PP · PP | [04](04-ictict309-user-documentation/) · [07](07-ictprg433-workplace-software-testing/) |
-| 5️⃣ Presentations | BSBCMM411 | 2 / 2 ✅ | PP | [06](06-instructional-video-google-sheets-budget/) |
+| 5️⃣ Presentations | BSBCMM411 | 2 / 2 ✅ | PP | [06](06-instructional-video-google-sheets-budget/) · [11](11-bsbcmm411-online-scams/) |
 | 6️⃣ Assessment | TAEASS412 · TAEASS413 | 6 / 6 ✅ | PP · PP | [08](08-assessment-and-validation/) |
 | 7️⃣ Online training and assessment | TAEASS404 · TAEDEL405 | 4 / 4 ✅ | PP · PP | [10](10-chcdiv001-online-diversity-sessions/) |
 | | **12 units** | **27 / 27** | **12 × PP** | |
@@ -103,7 +103,7 @@ The official digital copy is held on My eQuals, the Australian and New Zealand p
 | Task | Result |
 |---|---|
 | AT1 Create an instructional video | ✅ Satisfactory |
-| AT2 Present a current issue (online scams) | ✅ Satisfactory |
+| AT2 Present a current issue ([online scams](11-bsbcmm411-online-scams/)) | ✅ Satisfactory |
 | **Overall** | **PP** |
 
 > 💬 Assessor, on the video: *"You communicated confidently and maintained a good pace throughout."*

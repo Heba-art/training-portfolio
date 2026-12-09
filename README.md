@@ -57,6 +57,23 @@ My automation projects live in my other repos. This one shows the other half of 
   </tr>
 </table>
 
+## 🎤 Presentations
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="11-bsbcmm411-online-scams/"><img src="11-bsbcmm411-online-scams/cover.jpg" alt="Online Scams: Warning signs and safer choices"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎤 11 · Online Scams: Warning Signs and Safer Choices</h3>
+      A 10-minute talk to my class on a current issue: how to spot a scam and what to do next. The middle of it is one fake parcel text that the group pulls apart together.<br><br>
+      <img src="https://img.shields.io/badge/Face_to_face-Whole_class-E11D48?style=flat-square">
+      <img src="https://img.shields.io/badge/10_min-F5B83D?style=flat-square">
+      <img src="https://img.shields.io/badge/BSBCMM411-1F4E9C?style=flat-square">
+    </td>
+  </tr>
+</table>
+
 ## 🏗️ Qualification design
 
 <table>
@@ -182,7 +199,7 @@ Australian VET is competency-based, so units get a result, not a mark. My offici
 | TAEASS404 | Assess competence in an online environment | Elective (Group A) | [💻 10](10-chcdiv001-online-diversity-sessions/) | ✅ Competent (PP) |
 | TAEDEL405 | Plan, organise and facilitate online learning | Elective (Group A) | [💻 10](10-chcdiv001-online-diversity-sessions/) | ✅ Competent (PP) |
 | TAELLN422 | Use foundation skills resources, strategies and advice | Elective | [📘 04](04-ictict309-user-documentation/) · [🎧 05](05-ictict219-client-queries/) | ✅ Competent (PP) |
-| BSBCMM411 | Make presentations | Elective | [🎥 06](06-instructional-video-google-sheets-budget/) | ✅ Competent (PP) |
+| BSBCMM411 | Make presentations | Elective | [🎥 06](06-instructional-video-google-sheets-budget/) · [🎤 11](11-bsbcmm411-online-scams/) | ✅ Competent (PP) |
 
 📄 **Task-by-task results for all 27 assessment tasks, with assessor comments: [grade.md](grade.md)**
 
